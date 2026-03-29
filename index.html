@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday  Cute Si Didi 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #ffd6e0, #e0c3fc);
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  color: #ff4d88;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4d88;
+  color: white;
+  cursor: pointer;
+}
+
+/* INTRO */
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#intro h1 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Floating */
+.float {
+  position: fixed;
+  animation: floatUp 10s linear infinite;
+  opacity: 0.7;
+  font-size: 24px;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-10vh); }
+}
+
+/* Gallery */
+.gallery img {
+  width: 200px;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+/* Reasons animation */
+.reasons {
+  list-style: none;
+  padding: 0;
+}
+
+.reasons li {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s;
+  margin: 10px 0;
+}
+
+.reasons li.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Cake */
+#cake {
+  font-size: 80px;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+  <h1>Appke Cute Bhai ke taraf se chota surprise 💖🎁</h1>
+  <button onclick="enterSite()">Open Surprise ✨</button>
+</div>
+
+<h1>Happy 21st Birthday Didi 💖🎂</h1>
+
+<!-- Floating emojis -->
+<script>
+const emojis = ["💖","🎂","🚗"];
+for(let i=0;i<25;i++){
+  let el=document.createElement("div");
+  el.className="float";
+  el.style.left=Math.random()*100+"%";
+  el.style.animationDuration=(5+Math.random()*5)+"s";
+  el.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+  document.body.appendChild(el);
+}
+</script>
+
+<!-- Music -->
+<div class="section">
+<button onclick="document.getElementById('music').play()">Play Music 🎶</button>
+<audio id="music" src="song.mp3" loop></audio>
+</div>
+
+<!-- Message -->
+<div class="section">
+<h2>💌 Message</h2>
+<p>
+Thank you life mein humesha sath rehne ke liye 🤍 <br>
+Humesha sath hasne ke liye 😄 <br>
+Sath mazak udana, beizatti karna 😂 all are so beautiful with you 💫 <br><br>
+
+At the end, you mean very much to us 💖 <br>
+You are the best didu 🥺 <br>
+Thank you for always guiding me 🙌 <br><br>
+
+May Kanha ji bless you 🌸 <br>
+Aur jaldi se ek BMW mile 🚗😆 <br>
+Aur ek sundar jiju bhi 😜 <br>
+Aur hume jaldi se bhagina ya bhagini bhi mile 👶😂 <br><br>
+
+Happy Birthday Didi 💗🎂🎈 <br>
+We love you dii 💗
+</p>
+</div>
+
+<!-- Photos -->
+<div class="section gallery">
+<h2>📸 Memory Lane</h2>
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+</div>
+
+<!-- Reasons -->
+<div class="section">
+<h2>✨ 21 Reasons Why You're Amazing ✨</h2>
+<ul class="reasons">
+<li>Nakhre 😏</li>
+<li>Cuteness 🥺</li>
+<li>Anger 😤</li>
+<li>Gusse wala care 💖</li>
+<li>Sabko pitne wala attitude 😂</li>
+<li>Bhaiyo ke sath rahke Bhai ban na 😎</li>
+<li>Ek shakhs se milne ki khushi mein kudna 💃</li>
+<li>BMW fangirl hona 🚗💨</li>
+<li>BTS army hona 💜</li>
+<li>Sabko support karna 🙌</li>
+<li>Bhaiyo jaisa jigra hona 💪</li>
+<li>Sundarta raniyo wali 👑</li>
+<li>Shaadi ki umar nikalna 😂</li>
+<li>Jiju na milna 😜</li>
+<li>Khatarnaak hona 😈</li>
+<li>Beizatti karna 🤣</li>
+<li>Kudna uchalna 🐒</li>
+<li>Shaadi ki umar mein bacho wali harkate 😂</li>
+<li>Pretty hona 💕</li>
+<li>5'2 ki height hona 😆</li>
+<li>Jaldi se shaadi karlo 😜</li>
+<li>Sourav Joshi aaraha hai heeeyaaa 😂</li>
+</ul>
+</div>
+
+<!-- Cake -->
+<div class="section">
+<h2>🎂 Blow the Candles</h2>
+<div id="cake">🎂🕯️🕯️🕯️</div>
+
+<button onclick="startMic()">Blow via Mic 🎤</button>
+<button onclick="blowCandles()">Click to Blow</button>
+
+<p id="status"></p>
+</div><!-- Celebration -->
+<div class="section hidden" id="celebration">
+<h2>🎉 Yayyyy!!! 🎉</h2>
+<p>Happy Birthday Sundar Didi 💖💫</p>
+</div>
+
+<script>
+// Intro
+function enterSite(){
+  document.getElementById("intro").style.display="none";
+}
+
+// Scroll animation
+const items=document.querySelectorAll('.reasons li');
+window.addEventListener('scroll',()=>{
+  const trigger=window.innerHeight*0.9;
+  items.forEach((item,i)=>{
+    if(item.getBoundingClientRect().top<trigger){
+      setTimeout(()=>item.classList.add('show'),i*150);
+    }
+  });
+});
+
+// Blow manually
+function blowCandles(){
+  document.getElementById("cake").innerHTML="🎂";
+  celebrate();
+}
+
+// Mic
+async function startMic(){
+  document.getElementById("status").innerText="Blow into mic 💨";
+  const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  const ctx=new AudioContext();
+  const mic=ctx.createMediaStreamSource(stream);
+  const analyser=ctx.createAnalyser();
+  mic.connect(analyser);
+  const data=new Uint8Array(analyser.frequencyBinCount);
+
+  function detect(){
+    analyser.getByteFrequencyData(data);
+    let vol=data.reduce((a,b)=>a+b)/data.length;
+    if(vol>50){
+      document.getElementById("cake").innerHTML="🎂";
+      celebrate();
+      return;
+    }
+    requestAnimationFrame(detect);
+  }
+  detect();
+}
+
+// Celebration
+function celebrate(){
+  document.getElementById("celebration").classList.remove("hidden");
+
+  for(let i=0;i<40;i++){
+    let el=document.createElement("div");
+    el.className="float";
+    el.innerHTML="🎉";
+    el.style.left=Math.random()*100+"%";
+    el.style.animationDuration="3s";
+    document.body.appendChild(el);
+  }
+
+  new Audio("https://www.soundjay.com/explosion/explosion-01.mp3").play();
+}
+</script>
+
+</body>
+</html>
